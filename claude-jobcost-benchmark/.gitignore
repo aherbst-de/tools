@@ -1,0 +1,20 @@
+# Upstream sample checkout (clone separately; see README)
+/p-limit/
+
+# Generated benchmark outputs / ledger
+testrunner-ledger.csv
+testrunner-results.json
+testrunner.out
+testrunner.log
+
+# Scratch / scratch run captures
+haiku*.out
+haiku*.err
+haiku*.log
+smoke.*
+run.err
+run2
+run3
+result.json
+audit-report.md
+audit-prompt.txt.bak

@@ -1,0 +1,17 @@
+# This repo only tracks the tooling subdirectory.
+# Everything at the repo root is local scratch from benchmark runs.
+/p-limit/
+/run2
+/run3
+/result.json
+/run.err
+/audit-prompt.txt
+/audit-report.md
+/haiku*.out
+/haiku*.err
+/haiku*.log
+/smoke.*
+/testrunner-ledger.csv
+/testrunner-results.json
+/testrunner.out
+/testrunner.log

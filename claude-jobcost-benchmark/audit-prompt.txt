@@ -1,0 +1,25 @@
+Produce a dependency audit report for this repository at its current
+checked-out commit. Do not run any commands. Do not modify or
+create any files.
+Read only these files, in this order: package.json, readme.md,
+license, index.js, index.test-d.ts, test.js.
+
+Output the report as your final message, with these sections in order
+and nothing else:
+
+1. Identity — name, version, license, runtime requirements (one line each)
+2. Surface area — exported API, one bullet per export, signature only
+3. Dependencies — runtime deps and dev deps as two short lists
+4. Behavior summary — 4 to 6 sentences describing what the library does
+5. Risk checklist — exactly these six items, each marked PASS or FLAG
+   with one sentence of justification:
+   - License compatibility with MIT consumers
+   - Runtime dependency count
+   - Native or postinstall scripts
+   - Network or filesystem access in source
+   - Test coverage presence
+   - TypeScript types shipped
+6. Recommendation — adopt / adopt with caveats / avoid, one paragraph
+
+Hard limit: the report must be under 400 lines. Output only the
+report itself. Do not summarize what you did.
